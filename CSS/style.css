@@ -1,0 +1,99 @@
+/* --- Base Styles & Mobile First (Up to 600px) --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    font-size: 1rem; /* Base relative unit */
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: #fff;
+}
+
+.nav-links {
+    display: none; /* Hidden on mobile by default */
+}
+
+.menu-icon {
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.responsive-img {
+    width: 100vw; /* Using vw as requested */
+    height: auto;
+    display: block;
+}
+
+.content {
+    padding: 2rem 5%;
+    text-align: center;
+}
+
+.content h1 {
+    font-size: 1.5rem; /* em/rem for responsiveness */
+    margin-bottom: 1rem;
+}
+
+.btn-learn {
+    background-color: #5D9CEC;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+
+/* --- Tablet Styles (601px to 899px) --- */
+@media screen and (min-width: 601px) {
+    .menu-icon {
+        display: none;
+    }
+
+    .nav-links {
+        display: flex;
+        list-style: none;
+    }
+
+    .nav-links li {
+        margin-left: 20px;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: #333;
+    }
+
+    .content h1 {
+        font-size: 2rem;
+    }
+}
+
+/* --- Desktop Styles (900px and up) --- */
+@media screen and (min-width: 900px) {
+    .content {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 4rem 0;
+    }
+
+    .content h1 {
+        font-size: 2.5rem;
+    }
+
+    .responsive-img {
+        width: 80vw; /* Slightly narrower on large screens for aesthetics */
+        margin: 0 auto;
+    }
+}
