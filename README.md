@@ -1,6 +1,15 @@
-# Positioning, Flexbox, and Sizing Assignment
+Project Overview
+A simple, responsive web page built to practice Media Queries and Relative Units. The design adapts fluidly across mobile, tablet, and desktop viewports.
 
-This project demonstrates three core CSS layout techniques:
-1.  **Flexbox:** Used for the navigation bar to distribute space between links and the button.
-2.  **Floats:** Used to create a traditional 70/30 split layout for the main content and sidebar.
-3.  **Dynamic Sizing:** Utilizes `calc()`, `vh`, and `vw` units for a responsive feel.
+Key Features
+Mobile-First Design: Logic starts from the smallest screen to ensure performance.
+
+Media Queries: Breakpoints set at 601px (Tablet) and 900px (Desktop) as per the requirements.
+
+Flexible Units:
+
+vw (Viewport Width) used for image scaling.
+
+rem and em used for font sizing and padding to ensure the layout scales based on the user's root font settings.
+
+% used for container widths.
