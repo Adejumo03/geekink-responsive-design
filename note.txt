@@ -1,0 +1,1 @@
+In the CSS, I hid the navigation links on mobile and showed a "hamburger" icon to match common UI patterns for small screens. At the 601px mark, the links reappear and the icon disappears.
